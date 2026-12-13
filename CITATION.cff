@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "ice rink resurfacing pipeline built with Pixeltable"
+abstract: "A scheduled ice rink pipeline: idempotent ticks ingest ice-surface checks from three time zones, computed local dates and ISO weeks decide when to resurface, a run ledger makes every tick observable, and the checks export to Parquet and a PyTorch DataLoader."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-ice-rink-resurfacing"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-13
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "data-pipeline"
+  - "ice-rink"
+  - "pytorch"
+  - "parquet"
+  - "observability"
+  - "multimodal"
+  - "ai"

@@ -1,0 +1,75 @@
+{
+ "checks": [
+  {
+   "check_id": "mtl-arena-20261213T0738Z",
+   "rink_id": "mtl-arena",
+   "checked_at": "2026-12-13T07:38:00Z",
+   "thickness_mm": 36.2,
+   "surface_temp_c": -3.6,
+   "skaters": 114
+  },
+  {
+   "check_id": "mtl-arena-20261213T1001Z",
+   "rink_id": "mtl-arena",
+   "checked_at": "2026-12-13T10:01:00Z",
+   "thickness_mm": 35.8,
+   "surface_temp_c": -6.6,
+   "skaters": 42
+  },
+  {
+   "check_id": "spk-dome-20261213T0706Z",
+   "rink_id": "spk-dome",
+   "checked_at": "2026-12-13T07:06:00Z",
+   "thickness_mm": 39.2,
+   "surface_temp_c": -1.7,
+   "skaters": 67
+  },
+  {
+   "check_id": "spk-dome-20261213T0935Z",
+   "rink_id": "spk-dome",
+   "checked_at": "2026-12-13T09:35:00Z",
+   "thickness_mm": 27.2,
+   "surface_temp_c": -6.2,
+   "skaters": 70
+  },
+  {
+   "check_id": "tos-hall-20261213T0721Z",
+   "rink_id": "tos-hall",
+   "checked_at": "2026-12-13T07:21:00Z",
+   "thickness_mm": 23.8,
+   "surface_temp_c": -1.5,
+   "skaters": 38
+  },
+  {
+   "check_id": "tos-hall-20261213T0957Z",
+   "rink_id": "tos-hall",
+   "checked_at": "2026-12-13T09:57:00Z",
+   "thickness_mm": 32.4,
+   "surface_temp_c": -2.4,
+   "skaters": 149
+  }
+ ],
+ "resurfacings": [
+  {
+   "resurface_id": "spk-dome-flood-20261213T0716Z",
+   "rink_id": "spk-dome",
+   "started_at": "2026-12-13T16:16:00+09:00",
+   "finished_at": "2026-12-13T16:32:14+09:00",
+   "driver": "Ana"
+  },
+  {
+   "resurface_id": "tos-hall-flood-20261213T0731Z",
+   "rink_id": "tos-hall",
+   "started_at": "2026-12-13T08:31:00+01:00",
+   "finished_at": "2026-12-13T08:41:44+01:00",
+   "driver": "Dev"
+  },
+  {
+   "resurface_id": "tos-hall-flood-20261213T1007Z",
+   "rink_id": "tos-hall",
+   "started_at": "2026-12-13T11:07:00+01:00",
+   "finished_at": "2026-12-13T11:16:44+01:00",
+   "driver": "Dev"
+  }
+ ]
+}

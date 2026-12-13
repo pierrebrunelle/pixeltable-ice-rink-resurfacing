@@ -1,0 +1,3 @@
+{"rink_id": "mtl-arena", "name": "Montreal Community Arena", "tz": "America/Toronto", "deep_clean_every_days": 14, "last_deep_clean": "2026-12-03"}
+{"rink_id": "spk-dome", "name": "Sapporo Skating Dome", "tz": "Asia/Tokyo", "deep_clean_every_days": 10, "last_deep_clean": "2026-12-06"}
+{"rink_id": "tos-hall", "name": "Tromso Ice Hall", "tz": "Europe/Oslo", "deep_clean_every_days": 21, "last_deep_clean": "2026-11-30"}
